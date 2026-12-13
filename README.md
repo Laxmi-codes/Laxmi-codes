@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Laxmi Yadav! 👋
 
-<!--
-**Laxmi-codes/Laxmi-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Excel | SQL | Python | Power BI
 
-Here are some ideas to get you started:
+BE EXTC graduate passionate about data analytics and transforming data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Tools
+- **Excel:** Data cleaning and analysis
+- **SQL & MySQL:** Queries and database management
+- **Python:** Pandas, NumPy, Matplotlib
+- **Power BI:** Data visualization and dashboards
+
+### 📊 Featured Project
+
+**[Smart Retail Inventory Intelligence](https://github.com/Laxmi-codes/Smart-Retail-Inventory-Intelligence)**
+
+An end-to-end retail analytics project using Excel, Python, MySQL, SQL and Power BI.
+
+### 🎯 Currently
+- Building real-world Data Analytics projects.
+- Improving my SQL and Python skills.
+- Learning through hands-on practice.
+
+### 📫 Connect with me
+- GitHub: [Laxmi-codes](https://github.com/Laxmi-codes)
